@@ -27,7 +27,7 @@ st.set_page_config(
 # Path artefak berbasis lokasi file app.py (aman dari perbedaan working dir)
 # ---------------------------------------------------------------------------
 BASE_DIR = Path(__file__).resolve().parent
-MODEL_DIR = BASE_DIR / "model"
+MODEL_DIR = BASE_DIR 
 PLOTS_DIR = MODEL_DIR / "plots"
 
 MODEL_PATH = MODEL_DIR / "best_mobilenetv2.keras"
